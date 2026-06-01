@@ -1,0 +1,13 @@
+[general]
+name=CSV Choropleth Map Builder
+qgisMinimumVersion=4.0
+qgisMaximumVersion=4.99
+description=Builds a choropleth map from CSV values joined to polygon map data.
+version=0.2.0
+author=Codex
+email=
+about=Loads polygon map data from a selected directory, joins CSV values to map polygons, styles value classes and optional highlight outlines, and exports a PNG layout. Advanced options control layers, join columns, value split method, and colors.
+category=Vector
+icon=icon.svg
+experimental=False
+deprecated=False

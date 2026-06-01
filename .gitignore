@@ -1,0 +1,26 @@
+.venv/
+.uv-cache/
+.ruff_cache/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Local input/output data, not part of the QGIS plugin package.
+data/
+map_data/
+map-data/
+inputs/
+outputs/
+/*.csv
+/*.png
+/*.shp
+/*.shx
+/*.dbf
+/*.prj
+/*.cpg
+/*.qpj
